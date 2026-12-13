@@ -9,3 +9,4 @@ public final class Course {
         this.seats = seats;
     }
 }
+
